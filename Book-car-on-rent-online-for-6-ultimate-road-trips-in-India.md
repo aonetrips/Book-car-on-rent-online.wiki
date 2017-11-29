@@ -1,0 +1,17 @@
+Road is where the heart is. Indeed, no fun activity can match with the sheer pleasure of a good road trip. The excitement of getting out of your comfort zone is too good an experience. You have gathered your loved ones, packed essential items and now out on the road to explore a favourite destination of your choice. This sounds so good. Though there is long list of road-trips in a vast country like India but 6 of them guarantee the ultimate thrill. Book car on rent online to enjoy 
+them.
+
+Let’s check out 6 ultimate road trips in India
+
+1. **Delhi to Agra:** Yamuna expressway is possibly the best road in India at present for a perfect road trip. You can begin your journey from Delhi and the highway connects Delhi with the city of the white marble beauty the Taj Mahal. The highway is loved by the road trip enthusiasts for many reasons. Once in Agra, visit the splendid Taj, majestic Agra Fort and intriguing Fatehpur Sikri. In the road trip you cover the 165 km stretch of Expressway in less than 2 hours. Isn’t that amazing?
+
+2.** Delhi to Jaipur:** Delhi to Jaipur is fantastic road trip. There are two routes to finish the trip. First route is via NH8 which is 270 kms in total distance. Great sightseeing opportunity is present as you can explore, Charbhuja Temple, Trimurti Smarak and Ramdwara whereas, the second route is via NH21 which is 315 kms in total distance. If on this route you get the opportunity of sightseeing in Alwar. You explore Sariska National Park, Vinay Vilas Mahal, Bala Qila and Siliserh Lake. Book car on rent online for the ultimate thrill.
+
+3. **Manali to Leh Highway:** This is a dream road trip for any travel enthusiast. In fact this is the finest experience one can have through any road trip. Manali Leh Highway is a road that lead to Leh – Ladakh, which is simply heaven on earth. The trip is pure adventure and bliss. Any traveller collects lifetime memories while on this trip. This 474 km stretch is full of enthralling vistas that take you through the fabulous terrain, stunning scenery and fascinating valleys.
+
+4.** Dehradun to Nainital:** This is yet another pleasant trip which is all about lovely valleys, kind nature, majestic hills and amazing weather. Dehradun to Nainital trail goes through NH 72 that connects Ambala to the religious city of Haridwar and then NH 74 connecting Haridwar to Bareily in Uttar Pradesh. The distance from Nainital to Dehradun is 275 KMs which takes a 6-7 hour drive. The path makes the trip immensely pleasant and enjoyable. [Book car on rent online](https://www.aonetrips.com) to feel it.
+
+5. **Jaipur to Ranthambore:** This journey between pink city and a very famous wildlife destination in Rajasthan is simply mesmerising. Ranthambore is the largest national park in North India which offers a wide variety of wild animals like leopard, wild boar, tiger, hyena, sambar, sloth bear along with variety of birds and reptile species. A road trip is exciting as there are plentiful food joints on the way serving scrumptious Rajasthani dishes.
+
+6. **Chennai to Munnar:** This is one of the most famous road trips in India. Munnar, fondly called ‘Green Capital’ of India is the fascinating land of tea gardens and greenery. The road trip has all the beautiful twists and turns that anyone looks for in a journey and now you can book car on rent online to experience that. The hilly territories going through the lush green Tea gardens gives a feeling of cool refreshment.
+
